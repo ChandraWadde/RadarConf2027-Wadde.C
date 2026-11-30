@@ -5,7 +5,8 @@
 [![GNU Radio 3.10](https://img.shields.io/badge/GNU%20Radio-3.10-orange.svg)](https://www.gnuradio.org/)
 [![Conference](https://img.shields.io/badge/IEEE-RadarConf'27-green.svg)]()
 
-![System Architecture](docs/images/11.png)
+![System Architecture](https://github.com/ChandraWadde/RadarConf2027-Wadde.C/blob/main/13.png)
+![System Architecture](https://github.com/ChandraWadde/RadarConf2027-Wadde.C/blob/main/11.png)
 
 Open-source hardware architecture, GNU Radio UHD transceiver flowgraphs, and real-time Python 3D imaging pipeline for a **Trolley-Mounted UHF & L-Band (0.4–2.0 GHz) Stepped-Frequency Continuous-Wave Ground-Penetrating Radar (SFCW-GPR)** developed at the **WSI & 6G Lab, SRM University-AP**.
 
