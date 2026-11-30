@@ -111,8 +111,8 @@ pytest tests/
 
 ## Team & Affiliation
 
-* **Chandra Wadde** (Team Lead) — System Architecture, UHF/L-Band Antenna Design, 3D Migration (`chandra_wadde@srmap.edu.in`)
-* **Rupesh Kumar** — Faculty Advisor, WSI & 6G Lab, SRM University-AP, Amaravati, Andhra Pradesh, India
+* **Chandra Wadde** (Team Lead) — System Architecture, UHF/L-Band Antenna Design, 3D Migration (`chandra_vadde@srmap.edu.in`)
+* **Rupesh Kumar** — Mentor, Faculty Advisor, WSI & 6G Lab, SRM University-AP, Amaravati, Andhra Pradesh, India
 
 ## Citation
 
