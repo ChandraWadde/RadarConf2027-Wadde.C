@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software or hardware architecture, please cite it as below."
+authors:
+  - family-names: "Wadde"
+    given-names: "Chandra"
+    email: "chandra_wadde@srmap.edu.in"
+    affiliation: "WSI & 6G Lab, SRM University-AP"
+  - family-names: "Kumar"
+    given-names: "Rupesh"
+    affiliation: "WSI & 6G Lab, SRM University-AP"
+title: "Trolley-Mounted UHF and L-Band Stepped-Frequency Ground-Penetrating Radar (SFCW-GPR) for Subsurface Object Detection and 3D Imaging"
+version: 1.0.0
+date-released: 2026-11-30
+url: "https://github.com/wsi-6g-lab-srmap/sfcw-gpr-3d-imaging"
